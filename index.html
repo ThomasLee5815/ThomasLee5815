@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Lee · Equity Research</title>
+<meta name="description" content="Thomas Lee, Cornell Dyson undergraduate and incoming UBS Equity Research Summer Analyst. Resume, experience, and equity research reports.">
+<meta property="og:title" content="Thomas Lee · Equity Research">
+<meta property="og:description" content="Cornell Dyson undergraduate and incoming UBS Equity Research Summer Analyst.">
+<meta property="og:image" content="profile.jpg">
+<meta name="theme-color" content="#f7f7f5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f3a5f'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='white' text-anchor='middle'%3ETL%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --surface: #ffffff;
+    --text: #1b2430;
+    --muted: #5d6673;
+    --line: #e2e4e7;
+    --accent: #1f3a5f;
+    --accent-soft: #eef2f7;
+    --radius: 10px;
+    --max: 960px;
+    --nav-h: 60px;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 12px); -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--sans); }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  img { max-width: 100%; display: block; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
+
+  /* Nav */
+  .nav { position: sticky; top: 0; z-index: 50; background: rgba(247,247,245,.92); backdrop-filter: saturate(160%) blur(8px); -webkit-backdrop-filter: saturate(160%) blur(8px); border-bottom: 1px solid var(--line); }
+  .nav .wrap { height: var(--nav-h); display: flex; align-items: center; justify-content: space-between; }
+  .brand { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; color: var(--text); text-decoration: none; letter-spacing: .01em; }
+  .nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 26px; }
+  .nav ul a { color: var(--muted); text-decoration: none; font-size: .92rem; padding: 6px 0; border-bottom: 1.5px solid transparent; }
+  .nav ul a:hover, .nav ul a.active { color: var(--text); border-bottom-color: var(--accent); }
+  .menu-btn { display: none; background: none; border: 1px solid var(--line); border-radius: 8px; width: 42px; height: 38px; cursor: pointer; color: var(--text); }
+  .menu-btn span { display: block; width: 18px; height: 1.5px; background: currentColor; margin: 4px auto; transition: transform .2s, opacity .2s; }
+  .menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(5.5px) rotate(45deg); }
+  .menu-btn[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-5.5px) rotate(-45deg); }
+
+  @media (max-width: 760px) {
+    .menu-btn { display: block; }
+    .nav ul { display: none; position: absolute; top: var(--nav-h); left: 0; right: 0; flex-direction: column; gap: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 6px 22px 14px; }
+    .nav ul.open { display: flex; }
+    .nav ul a { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 1rem; }
+    .nav ul li:last-child a { border-bottom: 0; }
+    .nav ul a.active { border-bottom-color: var(--line); color: var(--accent); }
+  }
+
+  /* Sections */
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  h1, h2, h3 { margin: 0; font-weight: 600; }
+  h2 { font-family: var(--serif); font-size: 1.65rem; margin-bottom: 28px; letter-spacing: .005em; }
+  h2::after { content: ""; display: block; width: 36px; height: 2px; background: var(--accent); margin-top: 10px; }
+  .muted { color: var(--muted); }
+
+  /* Hero */
+  .hero { padding: 72px 0 64px; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 260px; gap: 48px; align-items: center; }
+  .hero h1 { font-family: var(--serif); font-size: clamp(2.3rem, 6vw, 3.2rem); line-height: 1.1; letter-spacing: -.005em; }
+  .hero .title { font-size: 1.1rem; color: var(--muted); margin: 14px 0 0; }
+  .hero .title strong { color: var(--text); font-weight: 600; }
+  .photo { width: 260px; aspect-ratio: 1 / 1; border-radius: 50%; overflow: hidden; background: var(--accent-soft); border: 1px solid var(--line); position: relative; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
+  .photo .ph { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; font-family: var(--serif); font-size: 4rem; color: var(--accent); }
+  .photo.fallback img { display: none; }
+  .photo.fallback .ph { display: flex; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 8px; font-size: .95rem; font-weight: 500; text-decoration: none; border: 1px solid var(--accent); min-height: 44px; }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.primary:hover { background: #172d4a; }
+  .btn.ghost { color: var(--accent); background: transparent; }
+  .btn.ghost:hover { background: var(--accent-soft); }
+
+  @media (max-width: 760px) {
+    .hero { padding: 40px 0 48px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 28px; text-align: center; }
+    .photo { width: 180px; margin: 0 auto; grid-row: 1; }
+    .actions { justify-content: center; }
+    section { padding: 48px 0; }
+  }
+
+  /* About */
+  .about p { font-size: 1.08rem; max-width: 68ch; margin: 0; }
+
+  /* Experience */
+  .group-label { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 0 0 14px; font-weight: 600; }
+  .group-label:not(:first-of-type) { margin-top: 40px; }
+  .job { display: grid; grid-template-columns: 1fr auto; gap: 2px 20px; padding: 20px 0; border-top: 1px solid var(--line); }
+  .job:last-of-type { border-bottom: 1px solid var(--line); }
+  .job h3 { font-size: 1.05rem; }
+  .job .role { color: var(--muted); font-size: .97rem; }
+  .job .meta { text-align: right; color: var(--muted); font-size: .9rem; white-space: nowrap; }
+  .job ul { grid-column: 1 / -1; margin: 10px 0 0; padding-left: 18px; }
+  .job li { margin: 6px 0; font-size: .96rem; }
+  .job li::marker { color: var(--accent); }
+  @media (max-width: 600px) {
+    .job { grid-template-columns: 1fr; }
+    .job .meta { text-align: left; white-space: normal; }
+  }
+
+  /* Research */
+  .reports { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .report { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; }
+  .report .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; height: 40px; }
+  .report .logo { height: 36px; width: auto; max-width: 130px; object-fit: contain; object-position: left center; }
+  .ticker { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .8rem; letter-spacing: .02em; }
+  .rating { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+  .report h3 { font-size: 1.05rem; margin: 14px 0 4px; }
+  .report .src { font-size: .85rem; color: var(--muted); margin: 0 0 14px; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: auto 0 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .stats dt { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+  .stats dd { margin: 2px 0 0; font-size: 1.2rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .report .pdf { font-size: .9rem; font-weight: 500; display: inline-flex; align-items: center; gap: 6px; min-height: 32px; }
+  .report .pdf.pending { color: var(--muted); font-weight: 400; font-style: italic; }
+  .research-note { margin: 0 0 24px; max-width: 68ch; }
+
+  /* Education */
+  .school { padding: 20px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr auto; gap: 2px 20px; }
+  .school:last-of-type { border-bottom: 1px solid var(--line); }
+  .school h3 { font-size: 1.05rem; }
+  .school .meta { text-align: right; color: var(--muted); font-size: .9rem; }
+  .school p { margin: 0; color: var(--muted); font-size: .96rem; }
+  @media (max-width: 600px) { .school { grid-template-columns: 1fr; } .school .meta { text-align: left; } }
+
+  /* Skills */
+  .tags { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; list-style: none; padding: 0; margin: 0; }
+  .tags li { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 11px 14px; font-size: .94rem; text-align: center; }
+
+  /* Contact */
+  .contact-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; max-width: 520px; }
+  .contact-list a { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--text); min-height: 44px; }
+  .contact-list a:hover { border-color: var(--accent); }
+  .contact-list .k { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  .contact-list .v { color: var(--accent); word-break: break-word; text-align: right; }
+
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a href="#top" class="brand">Thomas Lee</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <ul id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Thomas Lee</h1>
+        <p class="title"><strong>Incoming Equity Research Summer Analyst, UBS</strong><br>Applied Economics &amp; Management · Cornell University</p>
+        <div class="actions">
+          <a class="btn primary" href="#research">View research</a>
+          <a class="btn ghost" href="Lee.Thomas.Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        </div>
+      </div>
+      <div class="photo" id="photo">
+        <img src="profile.jpg" alt="Headshot of Thomas Lee" width="260" height="260" onerror="this.parentNode.classList.add('fallback')">
+        <div class="ph" aria-hidden="true">TL</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p>I'm a junior at Cornell University's Dyson School of Applied Economics and Management, concentrating in Business Analytics with a minor in Food Science through CALS. In summer 2027 I'll join UBS in New York as an Equity Research Summer Analyst. At Cornell I serve as a sector lead for Cornell Equity Research, founded the Cornell chapter of Velaris Investment Partners, and publish independent equity research on Substack.</p>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+
+      <p class="group-label">Professional</p>
+
+      <div class="job">
+        <div><h3>UBS</h3><div class="role">Incoming Equity Research Summer Analyst</div></div>
+        <div class="meta">Summer 2027<br>New York, NY</div>
+      </div>
+
+      <div class="job">
+        <div><h3>MCB Real Estate</h3><div class="role">Commercial Real Estate Intern</div></div>
+        <div class="meta">Jun 2026 – Jul 2026<br>Baltimore, MD</div>
+        <ul>
+          <li>Developed an acquisition model and investment committee memo for a 120-unit downtown Columbus multifamily asset, solving for a $19.8M purchase price to achieve a 15% LP net IRR across a 10-year hold with full debt, JV waterfall, and sensitivity analyses.</li>
+          <li>Conducted financial analysis of two commercial properties totaling 500K+ sqft, identifying $100K+ in accumulated tenant delinquencies and presenting remediation proposals to the property management team.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div><h3>University of Maryland, Environmental Finance Center</h3><div class="role">Finance Intern</div></div>
+        <div class="meta">Jun 2025 – Aug 2025<br>College Park, MD</div>
+        <ul>
+          <li>Assessed historical financial data of 33 Maryland municipalities, evaluating indicators such as Assets-to-Liabilities, Net Book Value-to-Cost of Tangible Capital Assets, and Government Transfers-to-Total Revenue to advise on long-term fiscal sustainability.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div><h3>Westlake Securities</h3><div class="role">Equity Research Intern</div></div>
+        <div class="meta">Oct 2024 – Dec 2024<br>Austin, TX</div>
+        <ul>
+          <li>Pitched B&amp;G Foods (NYSE: BGS) as a buy with a $9 PT (30% implied upside from $6.74) and Home Depot (NYSE: HD) as a hold with a $460 PT (8% implied upside from $427.92), as of Dec 2024.</li>
+        </ul>
+      </div>
+
+      <p class="group-label">Leadership</p>
+
+      <div class="job">
+        <div><h3>Independent Equity Research</h3><div class="role">Author, Self-Published Research on Substack</div></div>
+        <div class="meta">Aug 2025 – Present<br>Remote</div>
+        <ul>
+          <li>Published a report on Snowflake (NYSE: SNOW) as a HOLD with a base-case PT of $327.10 (-1.0% from $330.49 as of Aug 2026).</li>
+          <li>Published an analysis of Anduril Industries (ANIN.PVT) as bullish, with an implied valuation of $54B at a 27x revenue multiple.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div><h3>Velaris Investment Partners</h3><div class="role">Founder &amp; President</div></div>
+        <div class="meta">Oct 2025 – Present<br>Ithaca, NY</div>
+        <ul>
+          <li>Founded the Cornell University chapter, establishing its structure, recruiting process, and investment framework for a 20-member student-run public equities group focused on long-term growth positions.</li>
+          <li>Placed as semi-finalists at the University of Michigan UIC, pitching Archrock (NYSE: AROC) as a buy with a $39 PT from $23.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div><h3>Cornell Equity Research</h3><div class="role">Equity Research Sector Lead</div></div>
+        <div class="meta">Sep 2025 – Present<br>Ithaca, NY</div>
+        <ul>
+          <li>Pitched Constellation Energy (NYSE: CEG) as a buy with a $394 PT, +10% from $357.69 as of Dec 2025.</li>
+          <li>Pitched Cheniere Energy (NYSE: LNG) as a buy with a $255 PT, +25% from $204.64 as of Dec 2025.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div><h3>Smith Equity Research</h3><div class="role">Equity Research Analyst</div></div>
+        <div class="meta">Aug 2024 – May 2025<br>College Park, MD</div>
+        <ul>
+          <li>Pitched Delta Air Lines (NYSE: DAL) as a buy with bear/base/bull PTs of $55.10/$81.05/$86.35 (+21%/+78%/+90% from $45.54 as of May 2025).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section id="research">
+    <div class="wrap">
+      <h2>Equity Research</h2>
+      <p class="research-note muted">Independent reports and club or internship pitches. Price targets reflect the date of publication. More of my writing is on <a href="https://substack.com/@thomaslee610819" target="_blank" rel="noopener">Substack</a>.</p>
+
+      <!--
+        TO ADD A PDF: put the file in reports/ using the filename in the comment
+        above the card, then replace that card's <span class="pdf pending">...</span> with:
+        <a class="pdf" href="reports/FILENAME.pdf" target="_blank" rel="noopener">Read report (PDF) &rarr;</a>
+      -->
+      <div class="reports">
+
+        <article class="report">
+          <div class="top"><img class="logo" src="logos/SNOW.png" alt="Snowflake logo" loading="lazy"><span class="rating">Hold</span></div>
+          <h3>Snowflake, Inc.</h3>
+          <p class="src"><span class="ticker">NYSE: SNOW</span> · Independent · Aug 2026</p>
+          <dl class="stats"><div><dt>Price Target</dt><dd>$327.10</dd></div><div><dt>Implied ROI</dt><dd>&minus;1%</dd></div></dl>
+          <a class="pdf" href="reports/SNOW.pdf" target="_blank" rel="noopener">Read report (PDF) &rarr;</a>
+        </article>
+
+        <article class="report">
+          <div class="top"><img class="logo" src="logos/ANDURIL.png" alt="Anduril logo" loading="lazy"><span class="rating">Bullish</span></div>
+          <h3>Anduril Industries, Inc.</h3>
+          <p class="src"><span class="ticker">ANIN.PVT</span> · Independent · Jan 2026</p>
+          <dl class="stats"><div><dt>Implied Valuation</dt><dd>$54B</dd></div><div><dt>Revenue Multiple</dt><dd>27x</dd></div></dl>
+          <a class="pdf" href="reports/ANDURIL.pdf" target="_blank" rel="noopener">Read report (PDF) &rarr;</a>
+        </article>
+
+        <!-- reports/LNG.pdf -->
+        <article class="report">
+          <div class="top"><img class="logo" src="logos/LNG.png" alt="Cheniere Energy logo" loading="lazy"><span class="rating">Buy</span></div>
+          <h3>Cheniere Energy, Inc.</h3>
+          <p class="src"><span class="ticker">NYSE: LNG</span> · Cornell Equity Research · Dec 2025</p>
+          <dl class="stats"><div><dt>Price Target</dt><dd>$255.00</dd></div><div><dt>Implied ROI</dt><dd>+25%</dd></div></dl>
+          <span class="pdf pending">PDF coming soon</span>
+        </article>
+
+        <article class="report">
+          <div class="top"><img class="logo" src="logos/CEG.png" alt="Constellation Energy logo" loading="lazy"><span class="rating">Buy</span></div>
+          <h3>Constellation Energy Corp</h3>
+          <p class="src"><span class="ticker">NASDAQ: CEG</span> · Cornell Equity Research · Dec 2025</p>
+          <dl class="stats"><div><dt>Price Target</dt><dd>$393.65</dd></div><div><dt>Implied ROI</dt><dd>+10%</dd></div></dl>
+          <a class="pdf" href="reports/CEG.pdf" target="_blank" rel="noopener">Read report (PDF) &rarr;</a>
+        </article>
+
+        <!-- reports/AROC.pdf -->
+        <article class="report">
+          <div class="top"><img class="logo" src="logos/AROC.png" alt="Archrock logo" loading="lazy"><span class="rating">Buy</span></div>
+          <h3>Archrock, Inc.</h3>
+          <p class="src"><span class="ticker">NYSE: AROC</span> · Velaris · UIC semi-finalist</p>
+          <dl class="stats"><div><dt>Price Target</dt><dd>$39.00</dd></div><div><dt>Implied ROI</dt><dd>+70%</dd></div></dl>
+          <span class="pdf pending">PDF coming soon</span>
+        </article>
+
+        <article class="report">
+          <div class="top"><img class="logo" src="logos/DAL.png" alt="Delta Air Lines logo" loading="lazy"><span class="rating">Buy</span></div>
+          <h3>Delta Air Lines, Inc.</h3>
+          <p class="src"><span class="ticker">NYSE: DAL</span> · Smith Equity Research · May 2025</p>
+          <dl class="stats"><div><dt>Price Target</dt><dd>$81.05</dd></div><div><dt>Implied ROI</dt><dd>+78%</dd></div></dl>
+          <a class="pdf" href="reports/DAL.pdf" target="_blank" rel="noopener">Read report (PDF) &rarr;</a>
+        </article>
+
+        <!-- reports/BGS.pdf -->
+        <article class="report">
+          <div class="top"><img class="logo" src="logos/BGS.png" alt="B&amp;G Foods logo" loading="lazy"><span class="rating">Buy</span></div>
+          <h3>B&amp;G Foods, Inc.</h3>
+          <p class="src"><span class="ticker">NYSE: BGS</span> · Westlake Securities · Dec 2024</p>
+          <dl class="stats"><div><dt>Price Target</dt><dd>$9.00</dd></div><div><dt>Implied ROI</dt><dd>+30%</dd></div></dl>
+          <span class="pdf pending">PDF coming soon</span>
+        </article>
+
+        <!-- reports/HD.pdf -->
+        <article class="report">
+          <div class="top"><img class="logo" src="logos/HD.png" alt="The Home Depot logo" loading="lazy"><span class="rating">Hold</span></div>
+          <h3>The Home Depot, Inc.</h3>
+          <p class="src"><span class="ticker">NYSE: HD</span> · Westlake Securities · Dec 2024</p>
+          <dl class="stats"><div><dt>Price Target</dt><dd>$460.00</dd></div><div><dt>Implied ROI</dt><dd>+8%</dd></div></dl>
+          <span class="pdf pending">PDF coming soon</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="wrap">
+      <h2>Education</h2>
+      <div class="school">
+        <div>
+          <h3>Cornell University</h3>
+          <p>The Charles H. Dyson School of Applied Economics and Management</p>
+          <p>B.S. Applied Economics and Management · Concentration: Business Analytics · Minor: Food Science (CALS)</p>
+          <p>GPA: 3.70 / 4.30</p>
+        </div>
+        <div class="meta">Expected May 2028<br>Ithaca, NY</div>
+      </div>
+      <div class="school">
+        <div>
+          <h3>University of Maryland, College Park</h3>
+          <p>Robert H. Smith School of Business</p>
+          <p>B.S. coursework · Concentration: Finance</p>
+          <p>GPA: 4.00 / 4.00</p>
+        </div>
+        <div class="meta">Aug 2024 – May 2025<br>College Park, MD</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>Bloomberg</li>
+        <li>Capital IQ</li>
+        <li>FactSet</li>
+        <li>DCF Modeling</li>
+        <li>Excel (Financial Modeling)</li>
+        <li>SQL</li>
+        <li>Microsoft Access</li>
+        <li>Mandarin Chinese (Conversational)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><a href="mailto:tcl68@cornell.edu"><span class="k">Email</span><span class="v">tcl68@cornell.edu</span></a></li>
+        <li><a href="https://www.linkedin.com/in/thomaslee16" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">linkedin.com/in/thomaslee16</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Thomas Lee</div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.querySelector('.menu-btn');
+    var list = document.getElementById('nav-links');
+    function close() { list.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-label', 'Open menu'); }
+    btn.addEventListener('click', function () {
+      var open = list.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+    list.addEventListener('click', function (e) { if (e.target.tagName === 'A') close(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+
+    // Highlight the nav link for the section in view
+    var links = Array.prototype.slice.call(list.querySelectorAll('a'));
+    var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+    function onScroll() {
+      var y = window.scrollY + 120, current = null;
+      sections.forEach(function (s, i) { if (s && s.offsetTop <= y) current = i; });
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) current = sections.length - 1;
+      links.forEach(function (a, i) { a.classList.toggle('active', i === current); });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Photo: fall back to initials if the image is missing
+    var img = document.querySelector('#photo img');
+    if (img.complete && img.naturalWidth === 0) document.getElementById('photo').classList.add('fallback');
+
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  })();
+</script>
+</body>
+</html>
