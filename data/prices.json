@@ -1,40 +1,40 @@
 {
   "prices": {
     "AROC": {
-      "day_change_pct": 0.1074,
-      "price": 27.96,
-      "quote_time": 1797956754
+      "day_change_pct": 0,
+      "price": 27.93,
+      "quote_time": 1797959810
     },
     "BGS": {
-      "day_change_pct": 3.4325,
-      "price": 4.52,
-      "quote_time": 1797956794
+      "day_change_pct": 3.8902,
+      "price": 4.54,
+      "quote_time": 1797959779
     },
     "CEG": {
-      "day_change_pct": 0.1496,
-      "price": 281.15,
-      "quote_time": 1797956794
+      "day_change_pct": -0.4702,
+      "price": 279.41,
+      "quote_time": 1797959805
     },
     "DAL": {
-      "day_change_pct": -0.961,
-      "price": 81.42,
-      "quote_time": 1797956804
+      "day_change_pct": -0.6933,
+      "price": 81.64,
+      "quote_time": 1797959809
     },
     "HD": {
-      "day_change_pct": 0.0611,
-      "price": 327.76,
-      "quote_time": 1797956803
+      "day_change_pct": 0.287,
+      "price": 328.5,
+      "quote_time": 1797959832
     },
     "LNG": {
-      "day_change_pct": 0.3933,
-      "price": 316.52,
-      "quote_time": 1797956797
+      "day_change_pct": 0.2284,
+      "price": 316,
+      "quote_time": 1797959771
     },
     "SNOW": {
-      "day_change_pct": -1.4112,
-      "price": 292.73,
-      "quote_time": 1797956802
+      "day_change_pct": -1.593,
+      "price": 292.19,
+      "quote_time": 1797959811
     }
   },
-  "updated": "2026-12-22T16:27:26+00:00"
+  "updated": "2026-12-22T17:17:21+00:00"
 }
