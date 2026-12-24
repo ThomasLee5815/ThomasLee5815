@@ -8,12 +8,12 @@
     "BGS": {
       "day_change_pct": 2.9213,
       "price": 4.58,
-      "quote_time": 1798139874
+      "quote_time": 1798140377
     },
     "CEG": {
       "day_change_pct": -0.3408,
       "price": 280.7,
-      "quote_time": 1798139540
+      "quote_time": 1798140806
     },
     "DAL": {
       "day_change_pct": 0.8014,
@@ -23,7 +23,7 @@
     "HD": {
       "day_change_pct": 0.3108,
       "price": 332.44,
-      "quote_time": 1798139887
+      "quote_time": 1798141319
     },
     "LNG": {
       "day_change_pct": 1.6673,
@@ -33,8 +33,8 @@
     "SNOW": {
       "day_change_pct": 1.8911,
       "price": 298.49,
-      "quote_time": 1798140044
+      "quote_time": 1798142641
     }
   },
-  "updated": "2026-12-24T19:25:00+00:00"
+  "updated": "2026-12-24T20:05:28+00:00"
 }
